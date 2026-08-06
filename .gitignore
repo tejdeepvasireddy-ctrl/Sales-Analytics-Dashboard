@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+.env
+
+.DS_Store
+
+# Ignore large datasets
+*.csv
