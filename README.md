@@ -44,7 +44,15 @@ Interactive KPI Cards, Insights, Tables
 
 ## Dashboard Screenshots
 
-Placeholder screenshots are stored in the images directory and can be updated with your own exported dashboard images.
+Actual dashboard screenshots are included in the `images/` folder.
+
+![Dashboard Overview](images/dashboard.png)
+
+![Dashboard Overview 2](images/overview.png)
+
+![Dashboard Charts](images/charts.png)
+
+![Data Table](images/table.png)
 
 ## Dataset Information
 
