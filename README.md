@@ -1,65 +1,114 @@
 # Sales Analytics Dashboard
 
+A polished, production-style sales analytics dashboard built with Python, Plotly Dash, and SQL. This project is designed as a strong portfolio piece for data analyst, data science, and analytics internship applications.
+
 ## Project Overview
 
-This project analyzes sales data to discover business insights related to revenue, profit, products, and customer performance.
+The dashboard explores sales performance across categories, regions, customers, and product segments. It visualizes revenue, profitability, discount behavior, and monthly performance in an interactive interface suitable for executive review and portfolio presentation.
 
-The project uses PostgreSQL and SQL queries to store and analyze sales data. The insights can be visualized using Power BI dashboards.
+## Business Problem
+
+Organizations need a fast way to monitor sales health, identify high-performing categories, and uncover operational issues such as weak regions or low-margin products. This dashboard makes those insights accessible through a clean and interactive interface.
 
 ## Objectives
 
-- Analyze total sales and profit performance
-- Identify top-selling products
-- Understand customer purchasing behavior
-- Analyze monthly sales trends
-- Find profitable categories and segments
+- Monitor overall sales and profitability
+- Evaluate performance by category, segment, and region
+- Identify top customers and best-selling products
+- Analyze monthly trends and discount impact
+- Provide a polished dashboard experience for presentations and recruiting portfolios
 
-## Tech Stack
+## Technology Stack
 
-- PostgreSQL
-- SQL
-- Excel / CSV
-- Power BI
 - Python
+- Plotly Dash
+- Dash Bootstrap Components
+- Pandas, NumPy
+- Plotly Express and Graph Objects
+- PostgreSQL and SQL
+- Jupyter Notebook
 
-## SQL Analysis
+## Architecture Diagram
 
-Performed analysis:
-
-- Total sales calculation
-- Total profit calculation
-- Top 10 products by sales
-- Category-wise sales analysis
-- Monthly sales trends
-- Top customers by revenue
-
-## Project Structure
 ```text
-Sales-Analytics/
-│
-├── data/
-│   └── sales.csv
-│
-├── sql/
-│   └── analysis.sql
-│
-├── dashboard/
-│   └── sales_dashboard.pbix
-│
-├── images/
-│   └── dashboard_screenshot.png
-│
-├── notebooks/
-│
-├── README.md
-└── requirements.txt
+CSV Dataset
+   ↓
+Python Data Loader
+   ↓
+Dash Dashboard App
+   ↓
+Callbacks + Charts + Filters
+   ↓
+Interactive KPI Cards, Insights, Tables
+```
+
+## Dashboard Screenshots
+
+Placeholder screenshots are stored in the images directory and can be updated with your own exported dashboard images.
+
+## Dataset Information
+
+The project uses the sales_cleaned.csv file in the data folder. It contains transactional sales records with fields such as order date, category, sub-category, region, state, segment, product name, sales, profit, discount, and quantity.
+
+## Features
+
+- Modern responsive dashboard layout
+- KPI cards for revenue, profit, orders, customers, order value, discounts, quantity, and margin
+- Interactive filters for category, sub-category, region, state, segment, year, month, and ship mode
+- Multiple chart types including line, bar, pie, scatter, heatmap, treemap, sunburst, histogram, box plot, and area charts
+- Executive insights panel
+- Interactive data table with search, sorting, pagination, and CSV export
+- Light and dark mode support
+- Modular Python architecture
+
+## Installation
+
+1. Clone the repository.
+2. Create a virtual environment.
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the dashboard:
+
+```bash
+python dashboard/app.py
+```
+
+## Usage
+
+Open the local Dash app in your browser at http://127.0.0.1:8050.
+
+## SQL Queries
+
+The SQL scripts in the sql folder include:
+
+- Schema creation
+- Data import logic
+- Sales analysis
+- Profit analysis
+- Monthly analysis
+- Customer analysis
+- Region analysis
+- Window function examples
+- CTE examples
+- View creation
+
 ## Future Improvements
 
-- Build interactive Power BI dashboard
-- Add sales forecasting model
-- Automate data analysis pipeline
+- Add forecasting and anomaly detection
+- Connect the dashboard to PostgreSQL directly
+- Add authentication and user roles
+- Export charts as PNG directly from the UI
+- Add drill-down pages for products and customers
 
 ## Author
 
 Tejdeep Reddy
+
+## License
+
+MIT License
 

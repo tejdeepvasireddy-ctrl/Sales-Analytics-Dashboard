@@ -1,0 +1,20 @@
+-- Total Orders
+SELECT COUNT(*) AS total_orders
+FROM sales;
+
+-- Total Sales
+SELECT SUM("Sales") AS total_sales
+FROM sales;
+
+-- Total Profit
+SELECT SUM("Profit") AS total_profit
+FROM sales;
+
+-- Sales by Category
+SELECT "Category",
+       SUM("Sales") AS category_sales
+FROM sales
+GROUP BY "Category"
+ORDER BY category_sales DESC;
+
+cat sql/analysis.sql

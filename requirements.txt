@@ -1,5 +1,7 @@
 dash
-plotlypandas
+dash-bootstrap-components
+plotly
+pandas
 numpy
 matplotlib
 seaborn
